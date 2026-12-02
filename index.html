@@ -421,20 +421,49 @@ footer .src{font-size:.86rem;line-height:1.8;color:rgba(255,255,255,.5)}
 
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/favicon.ico">
+<!-- BIZ-LD:BEGIN -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "LegalService",
-  "name": "법률사무소 청변 이혼 · 가사 전담센터",
-  "alternateName": "인천 이혼 전담센터",
-  "description": "인천 서해구·청라·검단·루원시티 이혼·가사 전담 법률센터 - 대형로펌 출신 김수민 변호사가 이혼·재산분할·양육권·상간소송을 직접 수행합니다.",
-  "areaServed": "인천광역시",
-  "address": { "@type": "PostalAddress", "streetAddress": "가정로 451, 벨라미센텀시티2차 741호", "addressLocality": "인천광역시 서해구", "addressCountry": "KR" },
-  "telephone": "+82-10-9911-2793",
-  "url": "https://divorce.cheongbyeon.co.kr/",
-  "parentOrganization": { "@type": "LegalService", "name": "법률사무소 청변", "url": "https://cheongbyeon.co.kr/" }
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://divorce.cheongbyeon.co.kr/#center",
+      "name": "법률사무소 청변 이혼 · 가사 전담센터",
+      "alternateName": "인천 이혼 전담센터",
+      "serviceType": "이혼·가사 법률서비스",
+      "description": "법률사무소 청변이 운영하는 이혼·가사 전담 법률서비스. 이혼·재산분할·위자료·상간소송·양육권·양육비 사건에 대한 법률적 조력을 제공합니다.",
+      "url": "https://divorce.cheongbyeon.co.kr/",
+      "areaServed": {
+        "@type": "Country",
+        "name": "대한민국"
+      },
+      "provider": {
+        "@type": "LegalService",
+        "@id": "https://cheongbyeon.co.kr/#office",
+        "name": "법률사무소 청변",
+        "url": "https://cheongbyeon.co.kr/",
+        "image": "https://cheongbyeon.co.kr/og-image.png",
+        "telephone": "+82-10-9911-2793",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressRegion": "인천광역시",
+          "addressLocality": "서해구",
+          "streetAddress": "가정로 451, 벨라미센텀시티2차 741호",
+          "postalCode": "22832"
+        },
+        "hasMap": "https://map.naver.com/p/entry/place/2066065099",
+        "areaServed": {
+          "@type": "Country",
+          "name": "대한민국"
+        }
+      }
+    }
+  ]
 }
 </script>
+<!-- BIZ-LD:END -->
 <!-- 네이버 검색광고 전환추적 공통 스크립트 -->
 <script type="text/javascript" src="//wcs.naver.net/wcslog.js"></script>
 <script type="text/javascript">
@@ -1149,7 +1178,7 @@ function cb_naverLead(label) {
 
 <!-- ═══ 플로팅 상담 ═══ -->
 <div class="float" id="floatCta" data-show="false">
-  <a class="fitem" href="tel:01099112793" onclick="cb_naverLead('divorce_phone')">
+  <a class="fitem" href="tel:010-9911-2793" onclick="cb_naverLead('divorce_phone')">
     <span class="ic" aria-hidden="true">☎</span>
     <span><b>전화상담</b><em>010-9911-2793</em></span>
   </a>
@@ -1166,7 +1195,7 @@ function cb_naverLead(label) {
     <h2>남은 기간부터 확인하십시오</h2>
     <p>지금 상황이 어느 사유에 해당하는지, 그리고 기간이 얼마나 남았는지 —
        가지고 계신 자료만으로 현재 위치를 짚어드리는 것부터 시작하겠습니다.</p>
-    <a class="tel" href="tel:01099112793" onclick="cb_naverLead('divorce_phone')">010-9911-2793</a>
+    <a class="tel" href="tel:010-9911-2793" onclick="cb_naverLead('divorce_phone')">010-9911-2793</a>
     <a class="btn" href="https://cheongbyeon.co.kr/contact.html" target="_blank" rel="noopener">상담 문의하기</a>
   </div>
 </div>
@@ -1174,7 +1203,9 @@ function cb_naverLead(label) {
 <footer>
   <div class="w">
     <p class="src"><strong>법률사무소 청변</strong> · 김성찬 · 김수민 변호사 (대표변호사 김성찬)<br>
-      인천광역시 서해구 가정로 451, 741호 (루원시티)</p>
+      <!-- BIZ-NAP:BEGIN -->
+<a href="https://cheongbyeon.co.kr/index.html#location" style="color:inherit" title="오시는 길">인천광역시 서해구 가정로 451, 벨라미센텀시티2차 741호 (루원시티)</a>
+<!-- BIZ-NAP:END --></p>
     <p>※ 본 페이지는 현행 「민법」과 대법원 판례를 기준으로 작성한 일반적인 법률정보이며,
        개별 사안에 대한 법률자문이 아닙니다. 구체적인 사건은 사실관계와 증거에 따라 결론이 달라질 수 있고,
        법령과 판례는 변경될 수 있으므로 실제 대응 시 최신 기준을 확인하시기 바랍니다.</p>
@@ -1232,11 +1263,13 @@ function cb_naverLead(label) {
       "dateModified": "2026-09-30",
       "author": {
         "@type": "Person",
+        "@id": "https://cheongbyeon.co.kr/#kim-sungchan",
         "name": "김성찬",
-        "jobTitle": "변호사",
-        "worksFor": { "@type": "LegalService", "name": "법률사무소 청변" }
+        "jobTitle": "대표변호사",
+        "url": "https://cheongbyeon.co.kr/about.html#kim",
+        "worksFor": { "@type": "LegalService", "@id": "https://cheongbyeon.co.kr/#office", "name": "법률사무소 청변", "url": "https://cheongbyeon.co.kr/" }
       },
-      "publisher": { "@type": "LegalService", "name": "법률사무소 청변" },
+      "publisher": { "@type": "LegalService", "@id": "https://cheongbyeon.co.kr/#office", "name": "법률사무소 청변", "url": "https://cheongbyeon.co.kr/" },
       "about": ["이혼", "재판상 이혼", "민법 제840조", "유책배우자", "재산분할", "위자료"],
       "keywords": "인천 이혼변호사, 재판상 이혼, 이혼 사유, 민법 840조, 유책배우자 이혼청구, 부정한 행위, 악의의 유기, 심히 부당한 대우, 혼인을 계속하기 어려운 중대한 사유, 인천가정법원, 루원시티 변호사",
       "citation": [
@@ -1250,29 +1283,6 @@ function cb_naverLead(label) {
         "대법원 2004. 2. 27. 선고 2003므1890 판결",
         "대법원 2000. 9. 6. 선고 99므1886 판결"
       ]
-    },
-    {
-      "@type": "LegalService",
-      "name": "법률사무소 청변",
-      "description": "인천 서해구 루원시티·청라 소재 법률사무소. 이혼·상간·재산분할·양육 등 가사사건과 인천가정법원 사건을 수행합니다.",
-      "url": "https://divorce.cheongbyeon.co.kr/",
-      "telephone": "+82-10-9911-2793",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "가정로 451, 741호",
-        "addressLocality": "인천광역시 서해구",
-        "addressRegion": "인천광역시",
-        "postalCode": "22832",
-        "addressCountry": "KR"
-      },
-      "areaServed": [
-        { "@type": "AdministrativeArea", "name": "인천광역시" },
-        { "@type": "AdministrativeArea", "name": "인천광역시 서해구" },
-        { "@type": "AdministrativeArea", "name": "경기도 김포시" },
-        { "@type": "AdministrativeArea", "name": "경기도 부천시" }
-      ],
-      "knowsAbout": ["이혼", "협의이혼", "재판상 이혼", "재산분할", "위자료", "상간소송", "양육권", "양육비", "친권"],
-      "employee": { "@type": "Person", "name": "김성찬", "jobTitle": "대표변호사" }
     },
     {
   "@type": "FAQPage",

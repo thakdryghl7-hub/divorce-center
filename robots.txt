@@ -77,5 +77,4 @@ User-agent: *
 Allow: /
 
 # ─── 사이트맵 ───
-# 실제 도메인으로 바꾸세요
 Sitemap: https://divorce.cheongbyeon.co.kr/sitemap.xml
